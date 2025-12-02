@@ -7,7 +7,7 @@
     "build",
     ".env"
   ],
-  "name": "azure-resource-graph-mcp-server",
+  "name": "@iflow-mcp/azure-resource-graph-mcp-server",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
